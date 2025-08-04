@@ -1,0 +1,30 @@
+name: Magnata
+version: '1.0.0'
+main: com.pedrodalben.magnata.MagnataPlugin
+api-version: '1.21'
+description: Plugin para gerenciar o jogador mais rico do servidor
+author: pedrodalben
+website: https://github.com/pedrodalben/magnata-plugin
+
+depend:
+  - Vault
+  - LuckPerms
+  - PlaceholderAPI
+
+softdepend:
+  - CarbonChat
+
+commands:
+  magnata:
+    description: Comandos principais do Magnata
+    usage: /magnata <reload|current|history>
+    permission: magnata.admin
+    aliases: [mag]
+
+permissions:
+  magnata.admin:
+    description: Permite usar comandos administrativos
+    default: op
+  magnata.use:
+    description: Permite usar comandos básicos
+    default: true

@@ -1,0 +1,15 @@
+/home/pedro-dalben/Documentos/java/magnata/src/main/java/com/pedrodalben/magnata/listeners/PlayerListener.java
+/home/pedro-dalben/Documentos/java/magnata/src/main/java/com/pedrodalben/magnata/services/SimpleNetworkService.java
+/home/pedro-dalben/Documentos/java/magnata/src/main/java/com/pedrodalben/magnata/services/NetworkService.java
+/home/pedro-dalben/Documentos/java/magnata/src/main/java/com/pedrodalben/magnata/services/LocaleService.java
+/home/pedro-dalben/Documentos/java/magnata/src/main/java/com/pedrodalben/magnata/services/RedisNetworkService.java
+/home/pedro-dalben/Documentos/java/magnata/src/main/java/com/pedrodalben/magnata/services/VaultService.java
+/home/pedro-dalben/Documentos/java/magnata/src/main/java/com/pedrodalben/magnata/services/EconomyNetworkService.java
+/home/pedro-dalben/Documentos/java/magnata/src/main/java/com/pedrodalben/magnata/services/StorageService.java
+/home/pedro-dalben/Documentos/java/magnata/src/main/java/com/pedrodalben/magnata/services/LuckPermsService.java
+/home/pedro-dalben/Documentos/java/magnata/src/main/java/com/pedrodalben/magnata/commands/MagnataCommand.java
+/home/pedro-dalben/Documentos/java/magnata/src/main/java/com/pedrodalben/magnata/MagnataPlugin.java
+/home/pedro-dalben/Documentos/java/magnata/src/main/java/com/pedrodalben/magnata/services/CoinsEngineService.java
+/home/pedro-dalben/Documentos/java/magnata/src/main/java/com/pedrodalben/magnata/scheduler/MagnataScheduler.java
+/home/pedro-dalben/Documentos/java/magnata/src/main/java/com/pedrodalben/magnata/placeholders/MagnataPlaceholderExpansion.java
+/home/pedro-dalben/Documentos/java/magnata/src/main/java/com/pedrodalben/magnata/utils/MoneyFormatter.java

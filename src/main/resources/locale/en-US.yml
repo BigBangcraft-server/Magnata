@@ -1,0 +1,74 @@
+# Messages in English
+plugin:
+  enabled: "&aMagnata Plugin enabled successfully!"
+  disabled: "&cMagnata Plugin disabled!"
+  reloaded: "&aConfiguration reloaded successfully!"
+
+dependencies:
+  vault_not_found: "&cVault not found! Economy features disabled."
+  luckperms_not_found: "&cLuckPerms not found! Group features disabled."
+  placeholderapi_not_found: "&ePlaceholderAPI not found! Placeholders will not work."
+
+commands:
+  no_permission: "&cYou don't have permission to use this command!"
+  invalid_usage: "&cInvalid usage! Use /magnata help to see available commands."
+  player_not_found: "&cPlayer not found!"
+
+  help:
+    header: "&6=== Magnata Commands ==="
+    current: "&e/magnata current &7- Shows current Magnata"
+    history: "&e/magnata history <player> &7- Shows player history"
+    reload: "&e/magnata reload &7- Reloads configuration &c(Admin)"
+    force: "&e/magnata force &7- Forces immediate check &c(Admin)"
+    help: "&e/magnata help &7- Shows this help"
+
+  current:
+    magnata_info: "&eCurrent Magnata: &a{player} &ewith &2${balance}"
+    no_magnata: "&7No Magnata defined at the moment."
+
+  history:
+    usage: "&cUsage: /magnata history <player>"
+    header: "&6=== {player}'s History ==="
+    no_history: "&7No history found for {player}"
+    entry: "&7• &2${balance} &7| {start_date} - {end_date} ({duration})"
+
+magnata:
+  change_detected: "&6[Magnata] &eMagnata change detected: {old_player} -> {new_player}"
+  new_magnata: "&6[Magnata] &eThe new Magnata is &a{player} &ewith &2${balance}!"
+  lost_title: "&c{player} is no longer Magnata..."
+  joined_server: "&eMagnata {player} joined the server!"
+  left_server: "&eMagnata {player} left the server!"
+
+titles:
+  gained:
+    title: "<gold>You are the Magnata!</gold>"
+    subtitle: "<yellow>Balance: ${balance}</yellow>"
+  lost:
+    title: "<red>You lost the Magnata title</red>"
+    subtitle: "<gray>Good luck next time!</gray>"
+
+scheduler:
+  started: "&aScheduler started! Checks every {minutes} minutes."
+  stopped: "&cScheduler stopped!"
+  no_players: "&eNo players found with balance!"
+  error: "&cError during Magnata check: {error}"
+
+storage:
+  mysql_connected: "&aMySQL connection established successfully!"
+  mysql_error: "&cError connecting to MySQL: {error}"
+  flatfile_setup: "&eFile system configured at: {folder}"
+  flatfile_error: "&cError creating history folder: {error}"
+  table_error: "&cError creating table: {error}"
+
+placeholders:
+  no_magnata: "None"
+  balance_format: "0.00"
+
+network:
+  enabled: "&aNetwork mode enabled for server: {server_name}"
+  disabled: "&cNetwork mode requires MySQL storage! Disabling network mode."
+  sync_requested: "&eNetwork-wide synchronization requested!"
+  sync_forced: "&eForced synchronization requested by {server}"
+  lock_failed: "&cCould not acquire lock for Magnata change. Attempt ignored."
+  state_synced: "&eState synchronized with network: Current Magnata is {player} (updated by {server})"
+  tasks_started: "&aNetwork tasks started (synchronization every {seconds}s)"

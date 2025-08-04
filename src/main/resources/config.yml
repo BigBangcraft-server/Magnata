@@ -1,0 +1,77 @@
+# Configuração de idioma (pt-BR ou en-US)
+locale: pt-BR
+
+# Configurações de rede para múltiplos servidores
+network:
+  enabled: false # Habilitar modo rede
+
+  server-name: "lobby" # Nome único deste servidor na rede
+  relay-broadcasts: true # Retransmitir broadcasts de outros servidores
+  sync-interval-seconds: 30 # Intervalo de sincronização entre servidores
+  global-check-only: true # Apenas um servidor faz verificação global
+  heartbeat-seconds: 60 # Intervalo de heartbeat Redis
+
+  # Configurações Redis (para comunicação em tempo real)
+  redis:
+    host: "localhost"
+    port: 6379
+    password: "" # Deixe vazio se não houver senha
+    database: 0
+
+storage:
+  type: flatfile # flatfile ou mysql (OBRIGATÓRIO mysql para rede - histórico e dados persistentes)
+  mysql:
+    host: localhost
+    port: 3306
+    database: magnata_db
+    username: root
+    password: "senha"
+
+update_interval_minutes: 5
+
+# Configurações do CoinsEngine
+coinsengine:
+  enabled: true # Usar CoinsEngine ao invés de Vault
+  primary-currency: "coins" # Moeda principal para verificar o Magnata
+  max-offline-check: 1000 # Máximo de jogadores offline para verificar (performance)
+
+luckperms:
+  group: magnata
+  add_commands:
+    - "lp user {player} parent add {group}"
+  remove_commands:
+    - "lp user {player} parent remove {group}"
+
+rewards:
+  on_gain_commands:
+    - "give {player} diamond 5"
+    - "eco give {player} 1000"
+  on_loss_commands:
+    - "eco take {player} 500"
+    - "say {player} deixou de ser Magnata!"
+
+broadcast:
+  enabled: true
+  messages:
+    on_change:
+      - "&6[Magnata] &eO novo Magnata é &a%magnata_player% &ecom $%magnata_balance%!"
+    on_remove:
+      - "&c%old_magnata% não é mais Magnata..."
+  titles:
+    on_change:
+      title: "<gold>Você é o Magnata!</gold>"
+      subtitle: "<yellow>Saldo: $%magnata_balance%</yellow>"
+    on_remove:
+      title: "<red>Você perdeu o título de Magnata</red>"
+      subtitle: "<gray>Boa sorte na próxima!</gray>"
+
+history:
+  enabled: true
+  flatfile-folder: plugins/Magnata/history
+
+placeholders:
+  tag: "<gold>[Magnata]</gold>"
+
+# Configurações de debug
+debug:
+  log-no-changes: false # Log quando não há mudanças (pode gerar spam)
